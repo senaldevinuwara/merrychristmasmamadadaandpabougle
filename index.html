@@ -1756,6 +1756,7 @@
         <script>
             const audio = document.createElement("audio");
             audio.src = "./atlasaudio-chill-lounge-613497.mp3";
+            audio.loop = true;
             const musicButton = document.querySelector(".music-button");
             musicButton.addEventListener("click", playMusic);
             function playMusic() {
